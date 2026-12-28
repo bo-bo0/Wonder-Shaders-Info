@@ -22,3 +22,5 @@ Lights, shadows, sky, reflections and many other things become **Wonderful** wit
 <a href="https://www.patreon.com/c/boboMCmods"><img src="https://i.imgur.com/1EGs51Y.png" alt="patreon link to support me" width="360"></a>
 
 <a href="https://ko-fi.com/bo_bo"><img src="https://i.imgur.com/J5FW8zh.png" alt="ko-fi link to donate" width="366"></a>
+
+<div align="center"><b>&copy; bo bo - 2026</b></div>
